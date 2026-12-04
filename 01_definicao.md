@@ -1,6 +1,6 @@
 # 01_definicao.md: App RITMO (treinos + emagrecimento), versão 2
 
-> **Para a próxima IA:** antes de qualquer alteração, leia `AGENTS.md` e as instruções específicas da ferramenta (`CLAUDE.md` ou `.github/copilot-instructions.md`, quando aplicável) e depois leia este arquivo inteiro. Os materiais visuais estão em `design/references/`: consulte o `README.md`, o painel `ritmo-mvp-overview.webp` e o detalhe `workouts-screen.png`; não é necessário anexar imagens que não estejam nesse diretório. A próxima etapa de produto é a **Etapa 2**, ainda pendente. Não refaça decisões já definidas nem marque etapa como concluída sem cumprir seus critérios. Ao finalizar, atualize a seção 10 e registre a assinatura na seção 12.
+> **Para a próxima IA:** antes de qualquer alteração, leia `AGENTS.md` e as instruções específicas da ferramenta (`CLAUDE.md` ou `.github/copilot-instructions.md`, quando aplicável) e depois leia este arquivo inteiro. Os materiais visuais estão em `design/references/`: consulte o `README.md`, o painel `ritmo-mvp-overview.webp` e o detalhe `workouts-screen.png`; não é necessário anexar imagens que não estejam nesse diretório. A **Etapa 2** (código em `lib/data/`, branch `etapa-2`) está **em validação**: foi escrita, mas ainda não compilada; a primeira tarefa é compilar e testar (veja `02_modelos_e_banco.md`). Não refaça decisões já definidas nem marque etapa como concluída sem cumprir seus critérios. Ao finalizar, atualize a seção 10 e registre a assinatura na seção 12.
 
 ## 1. Objetivo
 App **pessoal**, para **Android**, de treinos e emagrecimento: registrar treinos e cargas, acompanhar peso/medidas, calcular meta calórica e gamificar com XP e streak. **Offline**, dados salvos no celular, sem login. Português do Brasil.
@@ -116,7 +116,7 @@ lib/
 | # | Etapa | Entregáveis | Status |
 |---|---|---|---|
 | 1 | Definição e arquitetura | Este arquivo | **Concluída** |
-| 2 | Modelos + banco local | Modelos, SQLite, CRUD (inclui XP e config) | Pendente |
+| 2 | Modelos + banco local | Modelos, SQLite, CRUD (inclui XP e config) | **Em validação** (código escrito, ainda não compilado) |
 | 3 | Base do app | 5 abas, tema escuro, tokens, Aparência com seletor de cor | Pendente |
 | 4 | Treinos | Lista, criar/editar, modelos prontos, sessão com cronômetro e carga anterior, histórico | Pendente |
 | 5 | Progresso | Peso, gráfico, medidas, IMC | Pendente |
@@ -126,6 +126,8 @@ lib/
 | 9 | Empacotamento | .apk, checklist de testes | Pendente |
 
 **Nota de status:** a publicação dos designs e a inclusão das instruções de trabalho são entregas documentais, não implementação de etapa do app. Portanto, a Etapa 2 permanece **Pendente**; nenhum código do produto foi implementado ou testado nesta passagem.
+
+**Etapa 2:** código escrito em `lib/data/` e schema SQL validado no SQLite, mas o app ainda não foi compilado nem testado no Flutter. Por isso o status é **Em validação**, e só vira Concluída com os critérios de `02_modelos_e_banco.md`.
 
 ## 11. Passagem de bastão
 1. **Antes de começar:** leia `AGENTS.md` e as instruções aplicáveis da ferramenta (`CLAUDE.md`, `.github/copilot-instructions.md`); leia este mapa e os materiais em `design/references/`. Os arquivos de instrução ajudam agentes compatíveis, mas não há garantia técnica de que toda IA ou ferramenta os leia automaticamente.
@@ -139,3 +141,4 @@ lib/
 - **Etapa 1**: concluída por Claude (Anthropic), 03/12/2026. Versão 2 revisada com a conversa do DeepSeek.
 - **Entrega documental — referências visuais**: índice e imagens preparados/publicados na branch `docs/visual-references`, em `design/references/` (README, painel geral e detalhe de Treinos); 03/12/2026.
 - **Entrega documental — regras e handoff de IA**: `AGENTS.md`, `CLAUDE.md`, `.github/copilot-instructions.md` e este mapa registrados na branch `docs/ai-handoff-rules`; 03/12/2026. Sem implementação do app; Etapa 2 permanece pendente.
+- **Etapa 2 (em validação)**: modelos, SQLite e repositórios em `lib/data/`; Claude (Anthropic), 03/12/2026; branch `etapa-2` (criada a partir de `docs/ai-handoff-rules`). Testado: schema SQL executado no SQLite (13 tabelas, chaves estrangeiras, "última carga", um peso por dia). Não executado: `flutter analyze`, compilação e testes Dart (sem Flutter disponível). Próximo passo: compilar, corrigir e rodar os critérios do `02_modelos_e_banco.md`.
