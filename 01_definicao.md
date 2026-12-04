@@ -1,6 +1,6 @@
 # 01_definicao.md: App RITMO (treinos + emagrecimento), versão 2
 
-> **Para a próxima IA:** leia este arquivo inteiro, anexe as 6 imagens do layout (feitas no Gemini) e continue da **Etapa 2**. Não refaça o que já está definido. Itens marcados **[PROPOSTA]** ainda precisam do OK do Michael (na Etapa 7). Ao terminar sua etapa, atualize o mapa (seção 10) e assine.
+> **Para a próxima IA:** antes de qualquer alteração, leia `AGENTS.md` e as instruções específicas da ferramenta (`CLAUDE.md` ou `.github/copilot-instructions.md`, quando aplicável) e depois leia este arquivo inteiro. Os materiais visuais estão em `design/references/`: consulte o `README.md`, o painel `ritmo-mvp-overview.webp` e o detalhe `workouts-screen.png`; não é necessário anexar imagens que não estejam nesse diretório. A próxima etapa de produto é a **Etapa 2**, ainda pendente. Não refaça decisões já definidas nem marque etapa como concluída sem cumprir seus critérios. Ao finalizar, atualize a seção 10 e registre a assinatura na seção 12.
 
 ## 1. Objetivo
 App **pessoal**, para **Android**, de treinos e emagrecimento: registrar treinos e cargas, acompanhar peso/medidas, calcular meta calórica e gamificar com XP e streak. **Offline**, dados salvos no celular, sem login. Português do Brasil.
@@ -125,8 +125,17 @@ lib/
 | 8 | Polimento | Notificações, erros, backup/exportar, Perfil completo | Pendente |
 | 9 | Empacotamento | .apk, checklist de testes | Pendente |
 
-## 11. Passagem de bastão
-1. Termine sua etapa e gere os arquivos dela. 2. Atualize a tabela da seção 10 (status + assinatura). 3. Entregue ao Michael este mapa + os arquivos. 4. A próxima IA continua da etapa seguinte.
+**Nota de status:** a publicação dos designs e a inclusão das instruções de trabalho são entregas documentais, não implementação de etapa do app. Portanto, a Etapa 2 permanece **Pendente**; nenhum código do produto foi implementado ou testado nesta passagem.
 
-## Assinaturas
+## 11. Passagem de bastão
+1. **Antes de começar:** leia `AGENTS.md` e as instruções aplicáveis da ferramenta (`CLAUDE.md`, `.github/copilot-instructions.md`); leia este mapa e os materiais em `design/references/`. Os arquivos de instrução ajudam agentes compatíveis, mas não há garantia técnica de que toda IA ou ferramenta os leia automaticamente.
+2. **Prepare a etapa:** confirme em qual branch está, examine o histórico e o trabalho anterior, identifique escopo e dependências, divida o trabalho em entregas pequenas e defina critérios de conclusão e testes. Crie uma branch própria para a etapa, baseada no trabalho anterior apropriado; não sobrescreva nem descarte trabalho existente.
+3. **Implemente e valide:** não declare a etapa concluída até o app compilar e os testes definidos passarem. Se não houver infraestrutura ou testes possíveis, registre a limitação; não reporte validação que não ocorreu.
+4. **Se houver bloqueio ou trabalho incompleto:** deixe a branch em estado seguro e registre o que foi feito, arquivos alterados, testes executados e resultados, bloqueio exato e próximo passo recomendado. Não comece uma etapa dependente sobre trabalho incompleto sem avisar Michael.
+5. **Atualize e passe adiante:** atualize a tabela da seção 10 apenas com status sustentados pelas evidências. Adicione na seção 12 uma assinatura breve com etapa/entrega, agente, data, branch/commit e testes ou bloqueios. Entregue a Michael um resumo e indique à próxima IA a branch de origem e o próximo passo.
+6. **Branches e main:** cada etapa deve ficar em branch própria, construída sobre o trabalho anterior. Não faça merge, push para `main` ou qualquer alteração na `main` sem autorização explícita de Michael.
+
+## 12. Assinaturas
 - **Etapa 1**: concluída por Claude (Anthropic), 03/12/2026. Versão 2 revisada com a conversa do DeepSeek.
+- **Entrega documental — referências visuais**: índice e imagens preparados/publicados na branch `docs/visual-references`, em `design/references/` (README, painel geral e detalhe de Treinos); 03/12/2026.
+- **Entrega documental — regras e handoff de IA**: `AGENTS.md`, `CLAUDE.md`, `.github/copilot-instructions.md` e este mapa registrados na branch `docs/ai-handoff-rules`; 03/12/2026. Sem implementação do app; Etapa 2 permanece pendente.
