@@ -117,7 +117,7 @@ lib/
 |---|---|---|---|
 | 1 | Definição e arquitetura | Este arquivo | **Concluída** |
 | 2 | Modelos + banco local | Modelos, SQLite, CRUD (inclui XP e config) | **Em validação** (código escrito, ainda não compilado) |
-| 3 | Base do app | 5 abas, tema escuro, tokens, Aparência com seletor de cor | Pendente |
+| 3 | Base do app | 5 abas, tema escuro, tokens, Aparência com seletor de cor | **Em validação** (código escrito, ainda não compilado; ver 03_base_do_app.md) |
 | 4 | Treinos | Lista, criar/editar, modelos prontos, sessão com cronômetro e carga anterior, histórico | Pendente |
 | 5 | Progresso | Peso, gráfico, medidas, IMC | Pendente |
 | 6 | Metas e cálculos | TMB, déficit, meta calórica, projeção | Pendente |
@@ -142,3 +142,4 @@ lib/
 - **Entrega documental — referências visuais**: índice e imagens preparados/publicados na branch `docs/visual-references`, em `design/references/` (README, painel geral e detalhe de Treinos); 03/12/2026.
 - **Entrega documental — regras e handoff de IA**: `AGENTS.md`, `CLAUDE.md`, `.github/copilot-instructions.md` e este mapa registrados na branch `docs/ai-handoff-rules`; 03/12/2026. Sem implementação do app; Etapa 2 permanece pendente.
 - **Etapa 2 (em validação)**: modelos, SQLite e repositórios em `lib/data/`; Claude (Anthropic), 03/12/2026; branch `etapa-2` (criada a partir de `docs/ai-handoff-rules`). Testado: schema SQL executado no SQLite (13 tabelas, chaves estrangeiras, "última carga", um peso por dia). Não executado: `flutter analyze`, compilação e testes Dart (sem Flutter disponível). Próximo passo: compilar, corrigir e rodar os critérios do `02_modelos_e_banco.md`.
+- **Etapa 3 (em validação)**: base do app (5 abas, tema escuro, tokens, Aparência com seletor de cor) em `lib/core`, `lib/widgets`, `lib/features`, `lib/main.dart`; Claude (Anthropic), 04/12/2026; branch `etapa-3` (a criar a partir de `etapa-2`). Executado: `dart analyze` e 6 testes da lógica de cores (`test/tokens_test.dart`) em Dart puro, com shims do Flutter/sqflite; contrastes: Violeta 5,42:1 (texto branco), demais presets com texto escuro entre 5,21:1 e 18,51:1. Não executado: `flutter analyze`, `flutter test` e `flutter run`; os widgets nunca foram compilados nem vistos na tela.

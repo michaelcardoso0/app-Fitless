@@ -37,6 +37,11 @@ Dados iniciais criados no primeiro uso: perfil vazio, estado de XP zerado, cor `
 ## Ainda não existe (próximas etapas)
 Telas e tema (Etapa 3), treinos e modelos prontos (Etapa 4), gráficos (5), cálculos de TMB (6), regras de XP (7).
 
+## Testes já executados (04/12/2026)
+- Schema SQL rodado no SQLite: 13 tabelas, chaves estrangeiras, "última carga", um peso por dia, apagar treino mantém o histórico.
+- `dart analyze` em `lib/data`: sem problemas, **contra stubs do sqflite escritos de memória** (a API real pode diferir em detalhes).
+- Não executado: `flutter analyze` e testes no Flutter real.
+
 ## Critérios para marcar a Etapa 2 como Concluída
 1. `flutter analyze` sem erros.
 2. O app abre, cria o `ritmo.db` e as 13 tabelas (confirmar em log ou teste).
